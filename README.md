@@ -49,6 +49,10 @@ Below are the tasks assigned by the analyst team, along with my approach and ana
 
 <img width="501" height="336" alt="image" src="https://github.com/user-attachments/assets/4d778461-9762-4341-a274-88629620237d" />
 
+**Request 2:** Rewrite the factory production overview query using CTEs instead of subqueries.  
+
+<img width="631" height="311" alt="image" src="https://github.com/user-attachments/assets/386512d5-87f1-46c2-a47c-518a8679e5c5" />
+
 
 ---
 
@@ -59,8 +63,8 @@ Below are the tasks assigned by the analyst team, along with my approach and ana
 - Determine the unit price range for Wicked Choccy’s products.  
 - Filter products from other factories that are lower priced than Wicked Choccy’s minimum price.  
 
-**Screenshot:**  
-*Insert screenshot of SQL query and results here*
+<img width="530" height="278" alt="image" src="https://github.com/user-attachments/assets/ed23b527-3808-4f78-9d3f-ed4e50e3ef12" />
+
 
 ---
 
@@ -71,56 +75,18 @@ Below are the tasks assigned by the analyst team, along with my approach and ana
 - Filter orders with total value > $200.  
 - Count the number of qualifying orders.  
 
-**Screenshot:**  
-*Insert screenshot of SQL query and results here*
+<img width="659" height="528" alt="image" src="https://github.com/user-attachments/assets/f07d607c-4cda-4937-bde6-9047f246a6d1" />
+
+
+**A list of TOP 1% Orders**
+<img width="623" height="324" alt="image" src="https://github.com/user-attachments/assets/0255b593-4c3c-46bc-8476-21a09df1cb95" />
 
 ---
-
-### **Task 6 – Using CTEs**
-**Request:** Rewrite the factory production overview query (Task 3) using Common Table Expressions (CTEs) instead of subqueries.  
-
-**Approach:**  
-- Create a CTE to aggregate product counts per factory.  
-- Select results from the CTE for clarity and reusability.  
-
-**Screenshot:**  
-*Insert screenshot of SQL query and results here*
-
----
-
 ### **Task 7 – Product Ranking per Order**
 **Request:** Determine the most popular products in each order, ranked from 1 onward.  
 
-**Approach:**  
-- Count the quantity of each product in every order.  
-- Use window functions (`RANK()` or `DENSE_RANK()`) to assign rank per order.  
+<img width="507" height="161" alt="image" src="https://github.com/user-attachments/assets/94942557-3b6d-47a9-bf66-db6647a4e3b2" />
 
-**Screenshot:**  
-*Insert screenshot of SQL query and results here*
 
----
 
-### **Task 8 – Order Changes Over Time**
-**Request:** Track order changes over time for each customer, including units per order and changes from previous orders.  
 
-**Approach:**  
-- Sort orders by customer and date.  
-- Use window functions (`LAG()`) to calculate change in units from previous order.  
-
-**Screenshot:**  
-*Insert screenshot of SQL query and results here*
-
----
-
-## Skills & Tools
-- SQL (Joins, Aggregations, CTEs, Window Functions)  
-- Data analysis and exploration  
-- Customer and product behavior insights  
-- Trend identification and reporting  
-
----
-
-## Next Steps
-- Extend analysis to identify seasonal trends in orders.  
-- Integrate visualizations using Python (Pandas/Matplotlib) or Power BI.  
-- Recommend menu adjustments based on product popularity and pricing insights.  
